@@ -1,0 +1,95 @@
+{
+  "title": "宝宝云朵之旅绘本",
+  "pages": [
+    {
+      "img": "带字图/01.png",
+      "lines": [
+        "小宝贝的云朵之旅",
+        "开始啦"
+      ],
+      "layout": "标题上中，云床居下",
+      "verified": false
+    },
+    {
+      "img": "带字图/02.png",
+      "lines": [
+        "清晨，",
+        "星星和宝宝打招呼"
+      ],
+      "layout": "左下近景，右上文字",
+      "verified": false
+    },
+    {
+      "img": "带字图/03.png",
+      "lines": [
+        "小兔子跑来",
+        "陪宝宝玩耍"
+      ],
+      "layout": "右侧对视，左侧文字",
+      "verified": false
+    },
+    {
+      "img": "带字图/04.png",
+      "lines": [
+        "遇见路边",
+        "软软的小花"
+      ],
+      "layout": "远景花田上方居中文字",
+      "verified": false
+    },
+    {
+      "img": "带字图/05.png",
+      "lines": [
+        "月牙邀请宝宝",
+        "一起做梦"
+      ],
+      "layout": "人物左侧，右下文字",
+      "verified": false
+    },
+    {
+      "img": "带字图/06.png",
+      "lines": [
+        "宝宝接住了",
+        "一朵小云"
+      ],
+      "layout": "双手特写，下方居中文字",
+      "verified": false
+    },
+    {
+      "img": "带字图/07.png",
+      "lines": [
+        "小鹿远远",
+        "送来问候"
+      ],
+      "layout": "左侧远景，右上文字",
+      "verified": false
+    },
+    {
+      "img": "带字图/08.png",
+      "lines": [
+        "蝴蝶绕着宝宝",
+        "轻轻飞舞"
+      ],
+      "layout": "俯拍，左下文字",
+      "verified": false
+    },
+    {
+      "img": "带字图/09.png",
+      "lines": [
+        "晚风轻轻",
+        "拥抱小宝贝"
+      ],
+      "layout": "侧脸在右，左上文字",
+      "verified": false
+    },
+    {
+      "img": "带字图/10.png",
+      "lines": [
+        "所有美好，",
+        "都陪着你长大"
+      ],
+      "layout": "中景团聚，底部居中文字",
+      "verified": false
+    }
+  ]
+}
